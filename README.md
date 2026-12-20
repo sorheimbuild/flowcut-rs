@@ -24,4 +24,12 @@ cargo run -- plan input.mp4 --fps 120 --width 1920 --height 1080
 `ffprobe` must be on PATH. Output includes the source file path, so do not publish
 local clips or paths from private test runs.
 
-No license file is included; public visibility is not a reuse license.
+## License
+
+MIT. Copyright (c) 2026 sorheimbuild. You may use, modify, and distribute the
+code, including commercially, provided you keep the copyright and permission
+notice (`LICENSE`). That notice is the acknowledgment requirement. There is no
+warranty; see `LICENSE` for the full text.
+
+This applies to the original Rust spike. Third-party dependencies such as
+serde_json retain their own licenses.
