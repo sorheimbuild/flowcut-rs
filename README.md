@@ -5,6 +5,8 @@ prints a JSON plan with source fps/duration/frame count and a target-fps plan.
 
 This is a spike, not production. The ffmpeg and RIFE engines are not ported yet.
 
+Verified locally: `cargo test` passes 3 unit tests (FPS parsing edge cases).
+
 ## Build and test
 
 ```bash
